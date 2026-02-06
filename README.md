@@ -1,6 +1,6 @@
 [![REUSE status](https://api.reuse.software/badge/github.com/SAP/btp-solution-diagrams)](https://api.reuse.software/info/github.com/SAP/btp-solution-diagrams) [![Deploy static content to Pages](https://github.com/SAP/btp-solution-diagrams/actions/workflows/deploy-to-git-pages.yml/badge.svg)](https://github.com/SAP/btp-solution-diagrams/actions/workflows/deploy-to-git-pages.yml) [![Periodic Link Checker](https://github.com/SAP/btp-solution-diagrams/actions/workflows/periodic-link-watcher.yml/badge.svg)](https://github.com/SAP/btp-solution-diagrams/actions/workflows/periodic-link-watcher.yml) [![CodeQL](https://github.com/SAP/btp-solution-diagrams/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/SAP/btp-solution-diagrams/actions/workflows/github-code-scanning/codeql)
 
-# SAP BTP Solution Diagram Guidelines
+# SAP BTP Solution Diagram Guidelines - DRAFT
 
 ## About this project
 
